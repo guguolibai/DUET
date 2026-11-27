@@ -20,16 +20,20 @@ DUET/
 
 ## Installation
 
-Install PyTorch and PyTorch Geometric with versions compatible with the local CUDA toolkit, and then install the remaining dependencies:
+Python 3.11 is recommended. The experiments were run with CUDA 11.8 on an NVIDIA RTX 4090 GPU. Install the core packages used in this project as follows:
 
 ```bash
-conda create -n duet python=3.10 -y
+conda create -n duet python=3.11 -y
 conda activate duet
 
-pip install torch torchvision
-pip install torch-geometric
-pip install numpy scikit-learn munkres tqdm
+pip install torch==2.4.0 torchvision==0.19.0 --index-url https://download.pytorch.org/whl/cu118
+pip install torch-geometric==2.6.1
+
+pip install numpy==2.0.1 scipy==1.15.2 scikit-learn==1.6.1
+pip install munkres==1.1.4 tqdm==4.67.1
 ```
+
+For other CUDA versions, install PyTorch using a version compatible with the local CUDA toolkit.
 
 ## Data Preparation
 
