@@ -1,14 +1,12 @@
 <div align="center">
 
-# DUET
-
-### Dual-view Uncertainty Driven Entrusted Teaching for Contrastive Deep Graph Clustering
+# DUET: Dual-view Uncertainty Driven Entrusted Teaching for Contrastive Deep Graph Clustering
 
 [![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.4.0-EE4C2C?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![PyG](https://img.shields.io/badge/PyG-2.6.1-3C2179?logo=pyg&logoColor=white)](https://pyg.org/)
 [![CUDA](https://img.shields.io/badge/CUDA-11.8-76B900?logo=nvidia&logoColor=white)](https://developer.nvidia.com/cuda-toolkit)
-![Venue](https://img.shields.io/badge/ACM%20MM-2026-1F4E79)
+![Venue](https://img.shields.io/badge/ACM%20MM-2026-B31B1B)
 
 </div>
 
